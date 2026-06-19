@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sahel Ahmed 👋
 
-<!--
-**MDSahelAhmed/MDSahelAhmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+* M.S. in Artificial Intelligence (Data Analytics Specialization)
+* Passionate about AI, Machine Learning, Data Analytics, and Business Intelligence
+* Skilled in Python, Power BI, Data Analytics, and Cloud Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+
+* IBM Data Science Professional Certificate
+* Artificial Intelligence Fundamentals – IBM SkillsBuild
+* Power BI Fundamentals – Microsoft Learn
+* Google Cloud Computing Certificate
+* Python Programming Certificate – NPTEL
+
+## Technical Skills
+
+* Python
+* Power BI
+* Machine Learning
+* Data Analytics
+* SQL
+* Google Cloud Platform (GCP)
+
+## Connect With Me
+
+* LinkedIn: www.linkedin.com/in/mohmmad-sahel-ahmed
+* Email: sahelahmed975@gmail.com
+
